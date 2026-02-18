@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Credenciais
+.env
+*.pkl
+*.json
+session/
+!session/.gitkeep
+
+# Logs e screenshots
+logs/
+!logs/.gitkeep
+screenshots/
+!screenshots/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
